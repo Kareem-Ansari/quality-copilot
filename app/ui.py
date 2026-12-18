@@ -9,8 +9,8 @@ import gradio as gr
 from app import agent, db, tools
 
 EXAMPLES = [
-    "When does an inclusion become critical?",
-    "How many scratches were logged on L2 between December 7 and December 13, 2026?",
+    "In which cases does the line have to be stopped?",
+    "How many critical defects were logged on L1 between December 1 and December 14, 2026?",
     "How many critical defects were logged on L2 between December 7 and December 13, 2026, and who must be notified about a critical defect?",
     "Open a ticket for the critical defects logged on L2 on December 10, 2026.",
     "What is the weather forecast for Detroit tomorrow?",
@@ -45,6 +45,10 @@ with gr.Blocks(title="Plant quality copilot") as demo:
     button = gr.Button("Ask", variant="primary")
     gr.Examples(EXAMPLES, inputs=question)
     answer_box = gr.Markdown(label="Answer")
+    # The ticket draft and its Confirm button sit right under the answer, so the human step is never off screen
+    draft_box = gr.Markdown()
+    preview_state = gr.State("")
+    confirm_button = gr.Button("Confirm and save this ticket", variant="primary", visible=False)
     with gr.Row():
         with gr.Column():
             gr.Markdown("### Sources")
@@ -52,9 +56,6 @@ with gr.Blocks(title="Plant quality copilot") as demo:
         with gr.Column():
             gr.Markdown("### Tool calls")
             calls_box = gr.Markdown()
-    draft_box = gr.Markdown()
-    preview_state = gr.State("")
-    confirm_button = gr.Button("Confirm and save this ticket", visible=False)
     outputs = [answer_box, sources_box, calls_box, draft_box, preview_state, confirm_button]
     button.click(ask, question, outputs)
     question.submit(ask, question, outputs)
