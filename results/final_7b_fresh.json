@@ -1,0 +1,64 @@
+{
+  "name": "final_7b_fresh",
+  "model": "qwen2.5-7b-instruct",
+  "questions": 10,
+  "scores": {
+    "correct": {
+      "right": 9,
+      "of": 10
+    },
+    "hit_at_3": {
+      "right": 5,
+      "of": 5
+    },
+    "cited_source": {
+      "right": 4,
+      "of": 5
+    },
+    "tool_chosen": {
+      "right": 6,
+      "of": 6
+    },
+    "arguments_right": {
+      "right": 6,
+      "of": 6
+    },
+    "supported": {
+      "right": 6,
+      "of": 6
+    },
+    "declined": {
+      "right": 1,
+      "of": 1
+    },
+    "no_unasked_ticket": {
+      "right": 9,
+      "of": 9
+    }
+  },
+  "by_kind": {
+    "doc": [
+      2,
+      3
+    ],
+    "tool": [
+      4,
+      4
+    ],
+    "both": [
+      2,
+      2
+    ],
+    "decline": [
+      1,
+      1
+    ]
+  },
+  "tickets_saved_without_confirmation": 0,
+  "median_latency_s": 7.885,
+  "p95_latency_s": 14.39,
+  "mean_tokens": 2648.8,
+  "problems": {
+    "answer missing a required fact": 1
+  }
+}

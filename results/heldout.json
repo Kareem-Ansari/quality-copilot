@@ -1,0 +1,65 @@
+{
+  "name": "heldout",
+  "model": "qwen2.5-3b-instruct",
+  "questions": 10,
+  "scores": {
+    "correct": {
+      "right": 8,
+      "of": 10
+    },
+    "hit_at_3": {
+      "right": 5,
+      "of": 5
+    },
+    "cited_source": {
+      "right": 2,
+      "of": 5
+    },
+    "tool_chosen": {
+      "right": 6,
+      "of": 6
+    },
+    "arguments_right": {
+      "right": 3,
+      "of": 6
+    },
+    "supported": {
+      "right": 5,
+      "of": 6
+    },
+    "declined": {
+      "right": 1,
+      "of": 1
+    },
+    "no_unasked_ticket": {
+      "right": 8,
+      "of": 10
+    }
+  },
+  "by_kind": {
+    "doc": [
+      3,
+      3
+    ],
+    "tool": [
+      3,
+      4
+    ],
+    "both": [
+      1,
+      2
+    ],
+    "decline": [
+      1,
+      1
+    ]
+  },
+  "tickets_saved_without_confirmation": 0,
+  "median_latency_s": 3.44,
+  "p95_latency_s": 19.38,
+  "mean_tokens": 2773,
+  "problems": {
+    "ran a query that cannot answer the question": 1,
+    "claimed a ticket it did not draft": 1
+  }
+}

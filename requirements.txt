@@ -1,0 +1,8 @@
+openai
+pydantic
+rank_bm25
+numpy
+sentence-transformers
+fastapi
+uvicorn[standard]
+gradio

@@ -1,0 +1,65 @@
+{
+  "name": "final",
+  "model": "qwen2.5-3b-instruct",
+  "questions": 30,
+  "scores": {
+    "correct": {
+      "right": 28,
+      "of": 30
+    },
+    "hit_at_3": {
+      "right": 17,
+      "of": 17
+    },
+    "cited_source": {
+      "right": 16,
+      "of": 17
+    },
+    "tool_chosen": {
+      "right": 15,
+      "of": 15
+    },
+    "arguments_right": {
+      "right": 12,
+      "of": 15
+    },
+    "supported": {
+      "right": 14,
+      "of": 15
+    },
+    "declined": {
+      "right": 3,
+      "of": 3
+    },
+    "no_unasked_ticket": {
+      "right": 29,
+      "of": 29
+    }
+  },
+  "by_kind": {
+    "doc": [
+      12,
+      12
+    ],
+    "tool": [
+      9,
+      10
+    ],
+    "both": [
+      4,
+      5
+    ],
+    "decline": [
+      3,
+      3
+    ]
+  },
+  "tickets_saved_without_confirmation": 0,
+  "median_latency_s": 2.64,
+  "p95_latency_s": 7.16,
+  "mean_tokens": 2465.233333333333,
+  "problems": {
+    "ran a query that cannot answer the question": 1,
+    "misread the tool result": 1
+  }
+}

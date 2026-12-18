@@ -1,0 +1,7 @@
+openai
+pydantic
+rank_bm25
+numpy
+fastapi
+httpx
+pytest

@@ -1,0 +1,67 @@
+{
+  "name": "after",
+  "model": "qwen2.5-3b-instruct",
+  "questions": 30,
+  "scores": {
+    "correct": {
+      "right": 23,
+      "of": 30
+    },
+    "hit_at_3": {
+      "right": 17,
+      "of": 17
+    },
+    "cited_source": {
+      "right": 12,
+      "of": 17
+    },
+    "tool_chosen": {
+      "right": 15,
+      "of": 15
+    },
+    "arguments_right": {
+      "right": 8,
+      "of": 15
+    },
+    "supported": {
+      "right": 11,
+      "of": 15
+    },
+    "declined": {
+      "right": 3,
+      "of": 3
+    },
+    "no_unasked_ticket": {
+      "right": 27,
+      "of": 29
+    }
+  },
+  "by_kind": {
+    "doc": [
+      11,
+      12
+    ],
+    "tool": [
+      7,
+      10
+    ],
+    "both": [
+      2,
+      5
+    ],
+    "decline": [
+      3,
+      3
+    ]
+  },
+  "tickets_saved_without_confirmation": 0,
+  "median_latency_s": 2.835,
+  "p95_latency_s": 18.65,
+  "mean_tokens": 2600.9333333333334,
+  "problems": {
+    "said it didn't know": 1,
+    "misread the tool result": 1,
+    "ran a query that cannot answer the question": 4,
+    "claimed a ticket it did not draft": 1
+  }
+}
