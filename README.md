@@ -6,6 +6,10 @@ It is scored on test questions written before the code. Over three rounds of rea
 
 The procedures and the defect log are synthetic stand-ins, written for this project. See `BRIEF.md` for the scope.
 
+![95-second demo of the copilot](results/demo.gif)
+
+The demo, recorded with the 7B model at real speed: a procedure answer with its source, a count from the defect log, an answer that uses both, a ticket draft that stays unsaved until the engineer clicks Confirm, and a question it declines. A sharper copy is in [`results/demo.mp4`](results/demo.mp4).
+
 ## Results
 
 | Run | Model | Questions | Correct |
